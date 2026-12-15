@@ -682,16 +682,19 @@ h3 {
   background:var(--overwatch-accent);
 }
 .overwatch-axis,.overwatch-legend {
+  font-size:12px;
+  line-height:1.5;
+}
+.overwatch-axis {
+  margin:12px 0 0;
+  text-align:right;
+}
+.overwatch-legend {
   display:flex;
   flex-wrap:wrap;
   align-items:center;
   justify-content:space-between;
   gap:12px;
-  font-size:12px;
-  line-height:1.5;
-  margin:12px 0 0;
-}
-.overwatch-legend {
   margin-top:20px;
 }
 .overwatch-legend span:first-child {
@@ -859,7 +862,7 @@ h3 {
   font-size:16px;
 }
 .social-links>a:hover>span:last-child {
-  transform:translate(3px,-3px);
+  transform:translateX(3px);
 }
 .site-footer {
   display:flex;
