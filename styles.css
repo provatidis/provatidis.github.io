@@ -5,7 +5,6 @@
   --muted:#647166;
   --line:#d9ded4;
   --card:#fcfcf8;
-  --accent:#cfe695;
   --link-hover:#526b39;
   --contact:#e9eddc;
   --contact-ink:#2a402e;
@@ -41,6 +40,7 @@
   background:var(--paper);
   color:var(--ink);
 }
+/* The dark values appear twice: first for the theme toggle, then for visitors without JavaScript. Keep the two blocks identical. */
 :root[data-theme=dark] {
   --paper:#17221c;
   --ink:#e6ecdf;
